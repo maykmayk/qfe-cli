@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root {
+  --radius: 0.5rem;
+}
+
+body {
+  @apply bg-white text-gray-900;
+}
+
+h1 {
+  @apply text-3xl font-bold;
+}
